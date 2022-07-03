@@ -44,7 +44,7 @@ fetch -h
 fetch -u will list available options and kernel revisions
 ```
 
-#### Simple wifi helper (Debian / Devuan)
+#### Simple wifi helper (ifupdown)
 ```sh
 swh -h
 
