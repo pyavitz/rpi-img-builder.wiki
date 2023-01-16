@@ -28,22 +28,6 @@ deb-eeprom -h
 Note:
 Upon install please run 'deb-eeprom -u' before using this script.
 ```
-
-#### Using fetch ([initrd support](https://github.com/pyavitz/rpi-img-builder/pull/26))
-```sh
-Fetch, Linux kernel installer for the Raspberry Pi Image Builder
-fetch -h
-
-   -1       Linux 5.15.y LTS
-   -2       Linux Stable Branch
-   -f       Update Wifi/BT Firmware
-   -U       Update Raspberry Pi Userland
-
-   -u       Update Fetch
-
-fetch -u will list available options and kernel revisions
-```
-
 #### Simple wifi helper (ifupdown)
 ```sh
 swh -h
