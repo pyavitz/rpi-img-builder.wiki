@@ -22,7 +22,6 @@ Raspberry Pi 4B EEPROM Helper Script
 deb-eeprom -h
 
    -U       Upgrade eeprom package
-   -w       Transfer to USB	# Supported: EXT4, BTRFS and F2FS
    -u       Update script
 
 Note:
