@@ -8,24 +8,22 @@ nano userdata.txt
 CORES=`nproc`
 CFLAGS=""
 ```
-```sh
-### CLANG/LLVM
-CLANG_LLVM="LLVM=1 LLVM_IAS=1"
-lto_clang_thin=0	# 1 to enable (Arm64 only)
-```
 
 ### Scripts
 #### Using deb-eeprom ([usb_storage.quirks](https://github.com/pyavitz/rpi-img-builder/issues/17))
 
 ```sh
-Raspberry Pi 4B EEPROM Helper Script
-deb-eeprom -h
+sudo deb-eeprom
 
-   -U       Upgrade eeprom package
-   -u       Update script
+   CURRENT:   26.1-1
+   AVAILABLE: 26.1
 
-Note:
-Upon install please run 'deb-eeprom -u' before using this script.
+Arguments: upgrade		install stable release
+	   devel		install devel release
+	   check		release status
+	   edit			firmware release status
+
+	   update		deb-eeprom script
 ```
 #### Simple wifi helper (ifupdown)
 ```sh
